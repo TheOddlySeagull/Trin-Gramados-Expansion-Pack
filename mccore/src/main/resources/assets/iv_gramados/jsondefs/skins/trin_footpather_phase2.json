@@ -2,9 +2,7 @@
     "definitions": [
         {
             "subName": "_deepblackwalnutandruby_red",
-            "partTones": [
-                "_red"
-            ], 
+            "partTones": ["_red","_midend_r1_r","_lowend_r"], 
             "modelName": "trin_footpather",
             "subDescription": "Skin is added by Trin Gramados Expansion Pack, not part of original pack.",
             "name": "Trin Footpather Phase 1 - Deep Black & Ruby paint with Dark Walnut panel, Red Interior",

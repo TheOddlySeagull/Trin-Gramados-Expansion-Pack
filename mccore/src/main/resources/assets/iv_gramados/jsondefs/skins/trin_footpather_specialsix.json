@@ -2,9 +2,7 @@
     "definitions": [
         {
             "subName": "_ebony_explorer_b",
-            "partTones": [
-                "_brown"
-            ],
+            "partTones": ["_brown","_midend_r2_b","_lowend_b"],
             "modelName": "trin_footpather",
             "subDescription": "Skin is added by Trin Gramados Expansion Pack, not part of original pack.",
             "name": "Trin Footpather Special Six - Ebony Explorer, Brown Interior",
